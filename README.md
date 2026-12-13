@@ -37,3 +37,4 @@ focus:
   - Open Source & Rapid Prototyping
 currently_building: Local RAG pipelines & end-to-end ML projects
 ask_me_about: Python, LLMs, Computer Vision, or Hackathons
+```
