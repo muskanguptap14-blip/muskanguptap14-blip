@@ -1,16 +1,16 @@
 # Muskan-Gupta
-
 <!-- 1. Animated Header (capsule-render) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?text=Hey%20Everyone!%20🏴‍☠️&animation=fadeIn&type=waving&color=gradient&height=110" />
+  <img src="https://capsule-render.vercel.app/api?text=Hey%20Everyone!%20%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F&animation=fadeIn&type=waving&color=gradient&height=110" />
   <br/>
-  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cWxqb3hjcng3a3E3dnQ5OHI1aWo4OWFvNmFqYzJnYWpoczc5Z3RqaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TUOSneOOtImPurKwph/giphy.gif" width="220" alt="Monkey D. Luffy" />
+  <img src="https://i.giphy.com/media/TUOSneOOtImPurKwph/giphy.gif" width="220" alt="Monkey D. Luffy" />
 </p>
-
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=muskanguptap14-blip" alt="Muskan's GitHub stats" />
 </p>
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/muskanguptap14-blip/muskanguptap14-blip/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+</p>
 <h2>🚀 &nbsp;Some Tools I Have Used and Learned</h2>
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="45" height="45" />
@@ -38,3 +38,4 @@ focus:
 currently_building: Local RAG pipelines & end-to-end ML projects
 ask_me_about: Python, LLMs, Computer Vision, or Hackathons
 ```
+---
